@@ -1,7 +1,7 @@
 
 # Financial Assistant (Phidata multi-agent)
 
-Two Groq-powered agents — **Web Search** (DuckDuckGo) and **Finance** (yfinance) — plus a
+Gemini, Groq or OpenAI agents — **Web Search** (DuckDuckGo) and **Finance** (yfinance) — plus a
 **Financial Assistant** team agent that delegates to both.
 
 ## Setup
