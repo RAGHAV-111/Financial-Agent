@@ -67,7 +67,16 @@ It is read-only unless `GITHUB_ALLOW_WRITE=true`.
 - `static/index.html`: the chat UI
 - `financial_agent.py`: command-line runner for the team agent
 
-## How it works
+
+
+<img width="2704" height="1756" alt="image" src="https://github.com/user-attachments/assets/e3232bc5-1783-4746-b7a3-46170e36f2ed" />
+
+
+<img width="2704" height="1756" alt="image" src="https://github.com/user-attachments/assets/6fa6cfaa-4914-4008-9250-5491ff2701e9" />
+
+<img width="2704" height="1756" alt="image" src="https://github.com/user-attachments/assets/5c132bad-6c18-41f7-a5fc-7e79d0518d60" />
+
+
 
 <img width="1632" height="3470" alt="How it's built" src="https://github.com/user-attachments/assets/665bbedc-f5a5-4f7e-9795-ae96087fb915" />
 <img width="1632" height="2006" alt="How your question reaches the team" src="https://github.com/user-attachments/assets/edd38013-853c-4438-b778-012d9f94757d" />
